@@ -1,0 +1,28 @@
+# CE101 – LeetCode 121: Best Time to Buy and Sell Stock
+
+Analysis, testing, and time/space optimization of **LeetCode 121 (Best Time to Buy and Sell Stock)** in C99 for **CE101 – Algorithms and Computer Programming I** (Altınbaş University).
+
+## Problem Description
+Given an integer array `prices` where `prices[i]` represents the stock price on day `i`, find the maximum non-negative profit achievable by buying on one day and selling on a later day (`sell > buy`). If no profitable transaction exists, return `0`.
+
+## Repository File Inventory
+- `original.c` — Starter brute-force C99 implementation ($O(n^2)$ time, $O(n)$ auxiliary space).
+- `optimized_time.c` — Single-pass C99 implementation ($O(n)$ time, $O(1)$ auxiliary space).
+- `optimized_space.c` — Memory-optimized C99 implementation ($O(1)$ auxiliary space, $O(n)$ time; eliminates the variable-length array).
+- `report.pdf` — Complete written analysis answering Questions 1–5, including trace tables, test comparisons, complexity table, and AI disclosure.
+- `screenshots/test_original.png` — Terminal output compiling and running `original.c`.
+- `screenshots/extra_tests.png` — Terminal output running additional and edge-case test inputs.
+
+## GCC Compilation & Execution Commands (C99)
+```bash
+# 1. Starter baseline
+gcc -std=c99 -Wall -Wextra original.c -o original
+./original
+
+# 2. Time-optimized version
+gcc -std=c99 -Wall -Wextra optimized_time.c -o optimized_time
+./optimized_time
+
+# 3. Space-optimized version
+gcc -std=c99 -Wall -Wextra optimized_space.c -o optimized_space
+./optimized_space
